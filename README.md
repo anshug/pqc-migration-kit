@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, and manage the work against published deadlines.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, manage the work against published deadlines, and track the exceptions.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
 
@@ -13,6 +13,7 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 | 3 | [**PQC Vendor Briefing Checklist**](https://docs.google.com/spreadsheets/d/10HA7hMGSsgoiO1u4rVzyV5PklgTV-RvEtH-NP1PNsXQ/edit?usp=sharing) | 88 questions to send vendors across 18 domains, with what a good answer looks like and a scorecard |
 | 4 | [**PQC Migration Project Plan**](https://docs.google.com/spreadsheets/d/1C3Ys-iwjaK5-frDZRVtuLOOnARuoxzzuR9OiHffQiH8/edit?usp=sharing) (v1.1) | 79 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget |
 | 5 | [**Quantum Risk Assessment and Prioritization Worksheet**](https://docs.google.com/spreadsheets/d/1ZIA_Oqjjnj7EeZgiykSwAgr8PdBZtMD6q7vNPxYHLlA/edit?usp=sharing) (v1.1) | Scores each system with Mosca's test and a likelihood and impact matrix, checks it against the 2030 and 2031 deadlines, flags interim hardening, and sorts systems into migration waves |
+| 6 | [**PQC Exception and Risk Acceptance Register**](https://docs.google.com/spreadsheets/d/15mjbA3EnWhOXEqX47Q4G6VKw1uPEKktbfCGbaQhGsTA/edit?usp=sharing) | A register for systems that cannot migrate in time: the reason, the compensating controls, who accepted the risk, the expiry date and the exit plan, with a one-page record for sign-off |
 
 The templates are live Google Sheets. The links above always point to the latest version of each one.
 
@@ -23,8 +24,9 @@ The templates are live Google Sheets. The links above always point to the latest
 3. **CBOM template**: record what discovery finds, one row per algorithm, key, certificate or protocol.
 4. **Risk assessment worksheet**: score each system, decide what moves first, and set the migration waves.
 5. **Vendor checklist**: send the questions to your critical vendors and score the answers.
+6. **Exception register**: record every system that cannot migrate in time, with an approver, an expiry date and an exit plan.
 
-The project plan links to the other four at the tasks where each one is used.
+The project plan links to the first four at the tasks where each one is used. The exception register supports phase 8 of the plan.
 
 ## How to use the templates
 
@@ -43,6 +45,7 @@ Each workbook lists its own sources. The main ones are:
 - US [Executive Order 14412](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks) and [OMB M-26-15](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf)
 - Mosca and Mulholland, [*A Methodology for Quantum Risk Assessment*](https://globalriskinstitute.org/mp-files/a-methodology-for-quantum-risk-assessment-pdf.pdf/), and the Global Risk Institute [*Quantum Threat Timeline Report*](https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/)
 - [NIST SP 800-30 Rev. 1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf), *Guide for Conducting Risk Assessments*
+- [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), control CA-5 *Plan of Action and Milestones*, and the [PCI DSS](https://www.pcisecuritystandards.org/document_library/) compensating controls worksheet
 - The Chrome Security Team's [December 2026 notice](https://blog.google/security/keeping-https-connections-safe-in-chrome/) on CA keys that use ECDSA P-256
 - The [Post-Quantum Cryptography Coalition (PQCC)](https://pqcc.org) *PQC Migration Roadmap*
 - NIST NCCoE [*Migration to Post-Quantum Cryptography*](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) project
