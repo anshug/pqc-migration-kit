@@ -55,9 +55,9 @@ Each workbook lists its own sources. The main ones are:
 
 All templates are licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to use, share and adapt them, including commercially, as long as you give attribution.
 
-How to attribute, for example: "CBOM Template by Anshu Gupta, licensed under CC BY 4.0", with a link to the license and a note if you changed it.
+How to attribute, for example: "CBOM Template by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), licensed under CC BY 4.0", with a link to the license and a note if you changed it.
 
-Copyright 2026 Anshu Gupta. Provided as is, without warranty of any kind.
+Copyright 2026 [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Provided as is, without warranty of any kind.
 
 ## Feedback
 
