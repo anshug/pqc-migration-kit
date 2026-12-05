@@ -38,16 +38,16 @@ Each workbook opens on a Read me tab that explains its tabs, which cells to fill
 
 Each workbook lists its own sources. The main ones are:
 
-- NIST FIPS 203, 204 and 205, and NIST IR 8547 (transition timeline)
-- NSA CNSA 2.0, and the NSA advisory *Immediate Actions to Push Toward Post-Quantum* (December 2026)
-- US Executive Order 14412 and OMB M-26-15
-- Mosca and Mulholland, *A Methodology for Quantum Risk Assessment*, and the Global Risk Institute *Quantum Threat Timeline Report*
-- NIST SP 800-30 Rev. 1, *Guide for Conducting Risk Assessments*
-- The Chrome Security Team's December 2026 notice on CA keys that use ECDSA P-256
-- The Post-Quantum Cryptography Coalition (PQCC) *PQC Migration Roadmap*
-- NIST NCCoE *Migration to Post-Quantum Cryptography* project
-- ASD's ACSC, CISA and NSA, *Post-quantum questions to ask your vendors*
-- OWASP CycloneDX CBOM
+- NIST [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), and [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (transition timeline)
+- NSA [CNSA 2.0](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF), and the NSA advisory [*Immediate Actions to Push Toward Post-Quantum*](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) (December 2026)
+- US [Executive Order 14412](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks) and [OMB M-26-15](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf)
+- Mosca and Mulholland, [*A Methodology for Quantum Risk Assessment*](https://globalriskinstitute.org/mp-files/a-methodology-for-quantum-risk-assessment-pdf.pdf/), and the Global Risk Institute [*Quantum Threat Timeline Report*](https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/)
+- [NIST SP 800-30 Rev. 1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf), *Guide for Conducting Risk Assessments*
+- The Chrome Security Team's [December 2026 notice](https://blog.google/security/keeping-https-connections-safe-in-chrome/) on CA keys that use ECDSA P-256
+- The [Post-Quantum Cryptography Coalition (PQCC)](https://pqcc.org) *PQC Migration Roadmap*
+- NIST NCCoE [*Migration to Post-Quantum Cryptography*](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) project
+- ASD's ACSC, CISA and NSA, [*Post-quantum questions to ask your vendors*](https://www.cyber.gov.au/business-government/secure-design/quantum/post-quantum-questions-to-ask-your-vendors)
+- OWASP CycloneDX [*Authoritative Guide to CBOM*](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-CBOM-en.pdf)
 
 ## Things to know
 
