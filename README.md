@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, question your vendors, and manage the work against published deadlines.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, and manage the work against published deadlines.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
 
@@ -8,21 +8,23 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 
 | # | Template | What it is for |
 |---|---|---|
-| 1 | [**CBOM Template**](https://docs.google.com/spreadsheets/d/1y0B9ClYfhq7ALEBd5fzmswFMKlLftFkrGDI02R6cYvM/edit?usp=sharing) | A living Cryptographic Bill of Materials: 50 fields per cryptographic instance, mapped to CycloneDX, with automatic quantum-vulnerability flags, priority scoring and a dashboard |
+| 1 | [**CBOM Template**](https://docs.google.com/spreadsheets/d/1cJLGOviS_Umj7KW12YEyTShMKskcFxrz3gZ7atClBpA/edit?usp=sharing) (v1.2) | A living Cryptographic Bill of Materials: 53 fields per cryptographic instance, mapped to CycloneDX, with automatic quantum-vulnerability flags, a CNSA 1.0 interim hardening check, priority scoring and a dashboard |
 | 2 | [**Cryptographic Discovery Coverage Checklist**](https://docs.google.com/spreadsheets/d/1ESxyt2Jn3lFH1rYsElbfUX2jtSVkhpLmkwuK4xyQFdU/edit?usp=sharing) | Where cryptography hides, the technique that finds it, and what each technique misses |
 | 3 | [**PQC Vendor Briefing Checklist**](https://docs.google.com/spreadsheets/d/10HA7hMGSsgoiO1u4rVzyV5PklgTV-RvEtH-NP1PNsXQ/edit?usp=sharing) | 88 questions to send vendors across 18 domains, with what a good answer looks like and a scorecard |
-| 4 | [**PQC Migration Project Plan**](https://docs.google.com/spreadsheets/d/12_3s7Z9zfOL2aFQpY9FWd2_yYYJY7vUAfCfqmaSGC0c/edit?usp=sharing) | 78 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget |
+| 4 | [**PQC Migration Project Plan**](https://docs.google.com/spreadsheets/d/1C3Ys-iwjaK5-frDZRVtuLOOnARuoxzzuR9OiHffQiH8/edit?usp=sharing) (v1.1) | 79 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget |
+| 5 | [**Quantum Risk Assessment and Prioritization Worksheet**](https://docs.google.com/spreadsheets/d/1ZIA_Oqjjnj7EeZgiykSwAgr8PdBZtMD6q7vNPxYHLlA/edit?usp=sharing) (v1.1) | Scores each system with Mosca's test and a likelihood and impact matrix, checks it against the 2030 and 2031 deadlines, flags interim hardening, and sorts systems into migration waves |
 
-The templates are live Google Sheets, so each link always opens the current version.
+The templates are live Google Sheets. The links above always point to the latest version of each one.
 
 ## Suggested order
 
 1. **Project plan**: set the start date, name a sponsor and a migration lead, and confirm which deadlines apply to you.
 2. **Discovery checklist**: decide which discovery techniques you will run and who owns each.
 3. **CBOM template**: record what discovery finds, one row per algorithm, key, certificate or protocol.
-4. **Vendor checklist**: send the questions to your critical vendors and score the answers.
+4. **Risk assessment worksheet**: score each system, decide what moves first, and set the migration waves.
+5. **Vendor checklist**: send the questions to your critical vendors and score the answers.
 
-The project plan links to the other three at the tasks where each one is used.
+The project plan links to the other four at the tasks where each one is used.
 
 ## How to use the templates
 
@@ -39,6 +41,9 @@ Each workbook lists its own sources. The main ones are:
 - NIST FIPS 203, 204 and 205, and NIST IR 8547 (transition timeline)
 - NSA CNSA 2.0, and the NSA advisory *Immediate Actions to Push Toward Post-Quantum* (December 2026)
 - US Executive Order 14412 and OMB M-26-15
+- Mosca and Mulholland, *A Methodology for Quantum Risk Assessment*, and the Global Risk Institute *Quantum Threat Timeline Report*
+- NIST SP 800-30 Rev. 1, *Guide for Conducting Risk Assessments*
+- The Chrome Security Team's December 2026 notice on CA keys that use ECDSA P-256
 - The Post-Quantum Cryptography Coalition (PQCC) *PQC Migration Roadmap*
 - NIST NCCoE *Migration to Post-Quantum Cryptography* project
 - ASD's ACSC, CISA and NSA, *Post-quantum questions to ask your vendors*
