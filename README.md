@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, track the exceptions, and rehearse an emergency with a tabletop exercise.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, and brief executives and the board.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
 
@@ -16,8 +16,9 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 | 6 | [**PQC Exception and Risk Acceptance Register**](https://docs.google.com/spreadsheets/d/15mjbA3EnWhOXEqX47Q4G6VKw1uPEKktbfCGbaQhGsTA/edit?usp=sharing) | A register for systems that cannot migrate in time: the reason, the compensating controls, who accepted the risk, the expiry date and the exit plan, with a one-page record for sign-off |
 | 7 | [**PQC Cryptographic Policy and Standard**](https://docs.google.com/document/d/1qmPkdXkvkt6xs7opSAIBIyZUYFgMsTUCz5Rz6yqrYp8/edit?usp=sharing) (v1.2) | A ready-to-adopt policy and technical standard: approved algorithms and parameter sets, legacy and banned lists, hybrid rules, key and certificate lifetimes, migration dates and the exception process |
 | 8 | **Quantum-Break Tabletop Exercise: Operation Shattered Curve** (v1.1): [Facilitator edition](https://docs.google.com/document/d/1yqye8j_4KwfH7IldZyt1BtjPofqAHcOTjIfoRuZI49s/edit?usp=sharing) and [Player edition](https://docs.google.com/document/d/14S559OFnI1ILXCEo410KdhJBN7UbSKkxBgarisChugg/edit?usp=sharing) | A discussion-based exercise that tests how you would respond if 256-bit elliptic curves were broken overnight: 4 modules, 19 injects, 18 decisions, facilitator notes, a scoring rubric and a 90-day roadmap |
+| 9 | [**PQC Executive and Board Briefing Deck**](https://docs.google.com/presentation/d/1CwCwYYo86llK-Bxcxwfbql6NmOQeDs06fCIGYfkT_Wo/edit?usp=sharing) (v1.2) | A 16-slide deck to win funding and report status: the decisions needed, where you are exposed, the dates, three options, a 90-day plan, six oversight measures and the motion, with speaker notes and sources |
 
-The templates are live Google Sheets. The policy and the tabletop exercise are live Google Docs. The links above always point to the latest version of each one.
+The templates are live Google Sheets. The policy and the tabletop exercise are live Google Docs, and the briefing deck is a live Google Slides file. The links above always point to the latest version of each one.
 
 ## Suggested order
 
@@ -29,6 +30,7 @@ The templates are live Google Sheets. The policy and the tabletop exercise are l
 6. **Vendor checklist**: send the questions to your critical vendors and score the answers.
 7. **Exception register**: record every system that cannot migrate in time, with an approver, an expiry date and an exit plan.
 8. **Tabletop exercise**: run it once the inventory and policy exist, to find out whether the plan holds up when the timeline shrinks from years to days. Repeat it every 12 months.
+9. **Executive and board briefing deck**: use it first to win funding, filling it with what you know so far, then again each quarter to report progress from the other templates.
 
 The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on. The tabletop exercise points back to each template at the module where it closes a gap.
 
@@ -39,6 +41,18 @@ The project plan links to the CBOM, discovery checklist, vendor checklist and ri
 3. To work in Excel instead, choose **File > Download > Microsoft Excel (.xlsx)**. For the policy, choose **File > Download > Microsoft Word (.docx)**.
 
 Each workbook opens on a Read me tab that explains its tabs, which cells to fill in, and its sources. The policy opens with an About section: replace the items in [square brackets] and have legal and compliance review it before you adopt it.
+
+## How to use the briefing deck
+
+The deck is a template for an internal audience. It holds no real company data.
+
+1. Open the deck from the table above and make your own copy (**File > Make a copy**). To work in PowerPoint, choose **File > Download > Microsoft PowerPoint (.pptx)**.
+2. Replace every item in [square brackets]. The numbers come from the other templates: exposure and risk tiers from the risk worksheet, inventory coverage from the CBOM, vendor readiness from the vendor checklist, open exceptions from the exception register, and cost from the project plan.
+3. Read the speaker notes. They hold the detail, the wording for the motion and the sources.
+4. Slides 1 to 11 are the live presentation, and slides 12 to 15 are appendix and pre-read. Delete slide 16 (About this template) before you present, and keep the attribution line.
+5. If you only have five minutes, present slides 2, 4, 8 and 11.
+
+External facts in the deck were checked on 6 December 2026. Re-check them before each meeting.
 
 ## How to run the tabletop exercise
 
