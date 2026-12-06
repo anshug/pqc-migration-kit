@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, manage the work against published deadlines, and track the exceptions.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, and track the exceptions.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
 
@@ -14,27 +14,29 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 | 4 | [**PQC Migration Project Plan**](https://docs.google.com/spreadsheets/d/1C3Ys-iwjaK5-frDZRVtuLOOnARuoxzzuR9OiHffQiH8/edit?usp=sharing) (v1.1) | 79 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget |
 | 5 | [**Quantum Risk Assessment and Prioritization Worksheet**](https://docs.google.com/spreadsheets/d/1ZIA_Oqjjnj7EeZgiykSwAgr8PdBZtMD6q7vNPxYHLlA/edit?usp=sharing) (v1.1) | Scores each system with Mosca's test and a likelihood and impact matrix, checks it against the 2030 and 2031 deadlines, flags interim hardening, and sorts systems into migration waves |
 | 6 | [**PQC Exception and Risk Acceptance Register**](https://docs.google.com/spreadsheets/d/15mjbA3EnWhOXEqX47Q4G6VKw1uPEKktbfCGbaQhGsTA/edit?usp=sharing) | A register for systems that cannot migrate in time: the reason, the compensating controls, who accepted the risk, the expiry date and the exit plan, with a one-page record for sign-off |
+| 7 | [**PQC Cryptographic Policy and Standard**](https://docs.google.com/document/d/1qmPkdXkvkt6xs7opSAIBIyZUYFgMsTUCz5Rz6yqrYp8/edit?usp=sharing) (v1.2) | A ready-to-adopt policy and technical standard: approved algorithms and parameter sets, legacy and banned lists, hybrid rules, key and certificate lifetimes, migration dates and the exception process |
 
-The templates are live Google Sheets. The links above always point to the latest version of each one.
+The templates are live Google Sheets, and the policy is a live Google Doc. The links above always point to the latest version of each one.
 
 ## Suggested order
 
 1. **Project plan**: set the start date, name a sponsor and a migration lead, and confirm which deadlines apply to you.
-2. **Discovery checklist**: decide which discovery techniques you will run and who owns each.
-3. **CBOM template**: record what discovery finds, one row per algorithm, key, certificate or protocol.
-4. **Risk assessment worksheet**: score each system, decide what moves first, and set the migration waves.
-5. **Vendor checklist**: send the questions to your critical vendors and score the answers.
-6. **Exception register**: record every system that cannot migrate in time, with an approver, an expiry date and an exit plan.
+2. **Cryptographic policy and standard**: adopt the rules early, so every later step has something to measure against.
+3. **Discovery checklist**: decide which discovery techniques you will run and who owns each.
+4. **CBOM template**: record what discovery finds, one row per algorithm, key, certificate or protocol.
+5. **Risk assessment worksheet**: score each system, decide what moves first, and set the migration waves.
+6. **Vendor checklist**: send the questions to your critical vendors and score the answers.
+7. **Exception register**: record every system that cannot migrate in time, with an approver, an expiry date and an exit plan.
 
-The project plan links to the first four at the tasks where each one is used. The exception register supports phase 8 of the plan.
+The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on.
 
 ## How to use the templates
 
 1. Open a template from the table above.
 2. Choose **File > Make a copy** to save your own editable copy to Google Drive.
-3. To work in Excel instead, choose **File > Download > Microsoft Excel (.xlsx)**.
+3. To work in Excel instead, choose **File > Download > Microsoft Excel (.xlsx)**. For the policy, choose **File > Download > Microsoft Word (.docx)**.
 
-Each workbook opens on a Read me tab that explains its tabs, which cells to fill in, and its sources.
+Each workbook opens on a Read me tab that explains its tabs, which cells to fill in, and its sources. The policy opens with an About section: replace the items in [square brackets] and have legal and compliance review it before you adopt it.
 
 ## Guidance the kit draws on
 
@@ -46,6 +48,7 @@ Each workbook lists its own sources. The main ones are:
 - Mosca and Mulholland, [*A Methodology for Quantum Risk Assessment*](https://globalriskinstitute.org/mp-files/a-methodology-for-quantum-risk-assessment-pdf.pdf/), and the Global Risk Institute [*Quantum Threat Timeline Report*](https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/)
 - [NIST SP 800-30 Rev. 1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf), *Guide for Conducting Risk Assessments*
 - [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), control CA-5 *Plan of Action and Milestones*, and the [PCI DSS](https://www.pcisecuritystandards.org/document_library/) compensating controls worksheet
+- NIST's [statement of 3 December 2026](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) on recent research, [RFC 10024](https://datatracker.ietf.org/doc/rfc10024/) (hybrid key agreement for TLS 1.3) and the [CA/Browser Forum certificate lifetime schedule](https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/)
 - The Chrome Security Team's [December 2026 notice](https://blog.google/security/keeping-https-connections-safe-in-chrome/) on CA keys that use ECDSA P-256
 - The [Post-Quantum Cryptography Coalition (PQCC)](https://pqcc.org) *PQC Migration Roadmap*
 - NIST NCCoE [*Migration to Post-Quantum Cryptography*](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) project
