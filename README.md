@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, and track the exceptions.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, track the exceptions, and rehearse an emergency with a tabletop exercise.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
 
@@ -15,8 +15,9 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 | 5 | [**Quantum Risk Assessment and Prioritization Worksheet**](https://docs.google.com/spreadsheets/d/1ZIA_Oqjjnj7EeZgiykSwAgr8PdBZtMD6q7vNPxYHLlA/edit?usp=sharing) (v1.1) | Scores each system with Mosca's test and a likelihood and impact matrix, checks it against the 2030 and 2031 deadlines, flags interim hardening, and sorts systems into migration waves |
 | 6 | [**PQC Exception and Risk Acceptance Register**](https://docs.google.com/spreadsheets/d/15mjbA3EnWhOXEqX47Q4G6VKw1uPEKktbfCGbaQhGsTA/edit?usp=sharing) | A register for systems that cannot migrate in time: the reason, the compensating controls, who accepted the risk, the expiry date and the exit plan, with a one-page record for sign-off |
 | 7 | [**PQC Cryptographic Policy and Standard**](https://docs.google.com/document/d/1qmPkdXkvkt6xs7opSAIBIyZUYFgMsTUCz5Rz6yqrYp8/edit?usp=sharing) (v1.2) | A ready-to-adopt policy and technical standard: approved algorithms and parameter sets, legacy and banned lists, hybrid rules, key and certificate lifetimes, migration dates and the exception process |
+| 8 | **Quantum-Break Tabletop Exercise: Operation Shattered Curve** (v1.1): [Facilitator edition](https://docs.google.com/document/d/1yqye8j_4KwfH7IldZyt1BtjPofqAHcOTjIfoRuZI49s/edit?usp=sharing) and [Player edition](https://docs.google.com/document/d/14S559OFnI1ILXCEo410KdhJBN7UbSKkxBgarisChugg/edit?usp=sharing) | A discussion-based exercise that tests how you would respond if 256-bit elliptic curves were broken overnight: 4 modules, 19 injects, 18 decisions, facilitator notes, a scoring rubric and a 90-day roadmap |
 
-The templates are live Google Sheets, and the policy is a live Google Doc. The links above always point to the latest version of each one.
+The templates are live Google Sheets. The policy and the tabletop exercise are live Google Docs. The links above always point to the latest version of each one.
 
 ## Suggested order
 
@@ -27,8 +28,9 @@ The templates are live Google Sheets, and the policy is a live Google Doc. The l
 5. **Risk assessment worksheet**: score each system, decide what moves first, and set the migration waves.
 6. **Vendor checklist**: send the questions to your critical vendors and score the answers.
 7. **Exception register**: record every system that cannot migrate in time, with an approver, an expiry date and an exit plan.
+8. **Tabletop exercise**: run it once the inventory and policy exist, to find out whether the plan holds up when the timeline shrinks from years to days. Repeat it every 12 months.
 
-The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on.
+The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on. The tabletop exercise points back to each template at the module where it closes a gap.
 
 ## How to use the templates
 
@@ -38,9 +40,22 @@ The project plan links to the CBOM, discovery checklist, vendor checklist and ri
 
 Each workbook opens on a Read me tab that explains its tabs, which cells to fill in, and its sources. The policy opens with an About section: replace the items in [square brackets] and have legal and compliance review it before you adopt it.
 
+## How to run the tabletop exercise
+
+The scenario is fiction. As of 6 December 2026 no government agency or standards body has said that 256-bit elliptic curves are broken. The exercise is a discussion, and no systems are touched.
+
+1. Open both editions from the table above and make your own copy of each (**File > Make a copy**).
+2. Keep the **Facilitator edition** with the exercise staff only. It holds the injects, expected actions, scoring rubric, decision log and appendices.
+3. Send the **Player edition** to players one week before. It holds the overview, roles, ground rules and baseline environment, with no injects or answers.
+4. Replace the items in [square brackets] and the scenario numbers with your own, and work through the preparation checklist in section 6.
+5. Plan for about 4 hours with 8 to 15 players, a facilitator, an evaluator and a timekeeper. A 90 minute executive version is in Appendix D of the facilitator edition.
+6. Score the exercise with section 14, then issue the after-action report and improvement plan in section 16 within two weeks.
+
+Version 1.1 is a pilot release. Run it once with a facilitator who knows your environment and adjust before wide use.
+
 ## Guidance the kit draws on
 
-Each workbook lists its own sources. The main ones are:
+Each workbook and document lists its own sources. The main ones are:
 
 - NIST [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), and [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (transition timeline)
 - NSA [CNSA 2.0](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF), and the NSA advisory [*Immediate Actions to Push Toward Post-Quantum*](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) (December 2026)
@@ -50,6 +65,7 @@ Each workbook lists its own sources. The main ones are:
 - [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), control CA-5 *Plan of Action and Milestones*, and the [PCI DSS](https://www.pcisecuritystandards.org/document_library/) compensating controls worksheet
 - NIST's [statement of 3 December 2026](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) on recent research, [RFC 10024](https://datatracker.ietf.org/doc/rfc10024/) (hybrid key agreement for TLS 1.3) and the [CA/Browser Forum certificate lifetime schedule](https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/)
 - The Chrome Security Team's [December 2026 notice](https://blog.google/security/keeping-https-connections-safe-in-chrome/) on CA keys that use ECDSA P-256
+- For the tabletop exercise: the [CISA Tabletop Exercise Package](https://www.cisa.gov/resources-tools/resources/ctep-package-documents) documents, [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) and the [joint statement by Anthropic and OpenAI](https://www.anthropic.com/news/joint-statement-cryptography) of 5 December 2026
 - The [Post-Quantum Cryptography Coalition (PQCC)](https://pqcc.org) *PQC Migration Roadmap*
 - NIST NCCoE [*Migration to Post-Quantum Cryptography*](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) project
 - ASD's ACSC, CISA and NSA, [*Post-quantum questions to ask your vendors*](https://www.cyber.gov.au/business-government/secure-design/quantum/post-quantum-questions-to-ask-your-vendors)
