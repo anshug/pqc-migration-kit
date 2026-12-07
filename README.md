@@ -2,7 +2,7 @@
 
 Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, and brief executives and the board.
 
-Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com).
+Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under Project S of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://tejas-cyber-network.circle.so/checkout/executive-member)
 
 ## What is in the kit
 
