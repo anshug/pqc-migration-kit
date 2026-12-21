@@ -4,6 +4,11 @@ Open source templates to plan and run a post-quantum cryptography (PQC) migratio
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under [Project S (Skills)](https://docs.google.com/presentation/d/1LvQ-neAuVhU2dEkUm3f8KwKn3T94VR9SngJ53Xx52NI/edit?usp=sharing) of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://tejas-cyber-network.circle.so/checkout/executive-member)
 
+## Guide and video
+
+- **Full guide to the kit:** [anshugupta.com/pqc-migration-kit](https://www.anshugupta.com/pqc-migration-kit) and [fixinsecurity.com/pqc-migration-kit.html](https://www.fixinsecurity.com/pqc-migration-kit.html)
+- **Video:** [NSA's Post-Quantum Emergency: What You Need to Know and What to Do About It](https://youtu.be/mMdg-4-VuRc)
+
 ## What is in the kit
 
 | # | Template | What it is for |
