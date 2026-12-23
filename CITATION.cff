@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or adapt these templates, please cite them as below."
+title: "PQC Migration Kit: Post-Quantum Cryptography Migration Templates"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+url: "https://www.anshugupta.com/pqc-migration-kit"
+repository-code: "https://github.com/anshug/pqc-migration-kit"
+license: CC-BY-4.0
+keywords:
+  - post-quantum cryptography
+  - PQC migration
+  - CBOM
+  - cryptographic inventory
+  - crypto-agility
+  - CNSA 2.0

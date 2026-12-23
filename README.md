@@ -1,6 +1,17 @@
-# PQC Migration Kit
+# PQC Migration Kit: Post-Quantum Cryptography Migration Templates
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, put the commitments in the contract, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, brief executives and the board, and get public certificates ready for the 15 March 2027 browser cutoff.
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/pqc-migration-kit)](https://github.com/anshug/pqc-migration-kit/stargazers)
+
+![PQC Migration Kit: 11 free templates for post-quantum cryptography migration](assets/social-preview.png)
+
+**11 free, open source templates for CISOs, security architects, PKI and GRC teams who have to move an organization to post-quantum cryptography (PQC).** They open in Google Workspace and download to Excel, Word or PowerPoint.
+
+**Start with what you need:**
+[CBOM template](#what-is-in-the-kit) | [Project plan](#suggested-order) | [15 March 2027 certificate deadline](#how-to-use-the-certificate-readiness-checklist) | [Contract clauses](#how-to-use-the-contract-clause-library) | [Tabletop exercise](#how-to-run-the-tabletop-exercise) | [Board deck](#how-to-use-the-briefing-deck) | [FAQ](#faq)
+
+If the kit saves you time, please star the repo. It helps other security teams find it.
+
+Use the kit to plan and run a PQC migration: find your cryptography, rank the risk, question your vendors, put the commitments in the contract, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, brief executives and the board, and get public certificates ready for the 15 March 2027 browser cutoff.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under [Project S (Skills)](https://docs.google.com/presentation/d/1LvQ-neAuVhU2dEkUm3f8KwKn3T94VR9SngJ53Xx52NI/edit?usp=sharing) of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://tejas-cyber-network.circle.so/checkout/executive-member)
 
@@ -13,7 +24,7 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 
 | # | Template | What it is for |
 |---|---|---|
-| 1 | [**CBOM Template**](https://docs.google.com/spreadsheets/d/1cJLGOviS_Umj7KW12YEyTShMKskcFxrz3gZ7atClBpA/edit?usp=sharing) (v1.2) | A living Cryptographic Bill of Materials: 53 fields per cryptographic instance, mapped to CycloneDX, with automatic quantum-vulnerability flags, a CNSA 1.0 interim hardening check, priority scoring and a dashboard |
+| 1 | [**CBOM Template**](https://docs.google.com/spreadsheets/d/1cJLGOviS_Umj7KW12YEyTShMKskcFxrz3gZ7atClBpA/edit?usp=sharing) (v1.2) | A living Cryptographic Bill of Materials (CBOM), also called a cryptographic inventory: 53 fields per cryptographic instance, mapped to CycloneDX, with automatic quantum-vulnerability flags, a CNSA 1.0 interim hardening check, priority scoring and a dashboard |
 | 2 | [**Cryptographic Discovery Coverage Checklist**](https://docs.google.com/spreadsheets/d/1ESxyt2Jn3lFH1rYsElbfUX2jtSVkhpLmkwuK4xyQFdU/edit?usp=sharing) | Where cryptography hides, the technique that finds it, and what each technique misses |
 | 3 | [**PQC Vendor Briefing Checklist**](https://docs.google.com/spreadsheets/d/10HA7hMGSsgoiO1u4rVzyV5PklgTV-RvEtH-NP1PNsXQ/edit?usp=sharing) | 88 questions to send vendors across 18 domains, with what a good answer looks like and a scorecard |
 | 4 | [**PQC Migration Project Plan**](https://docs.google.com/spreadsheets/d/1C3Ys-iwjaK5-frDZRVtuLOOnARuoxzzuR9OiHffQiH8/edit?usp=sharing) (v1.1) | 79 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget |
@@ -103,6 +114,23 @@ The scenario is fiction. As of 6 December 2026 no government agency or standards
 
 Version 1.1 is a pilot release. Run it once with a facilitator who knows your environment and adjust before wide use.
 
+## FAQ
+
+**What is a CBOM?**
+A Cryptographic Bill of Materials is an inventory of the algorithms, keys, certificates and protocols your systems use. The CBOM template in this kit is mapped to CycloneDX.
+
+**Where should I start a PQC migration?**
+Start with the project plan and the cryptographic policy, then run discovery and record the results in the CBOM. Run the 15 March 2027 certificate checklist alongside them, because its dates do not wait. See [Suggested order](#suggested-order).
+
+**Which standards does the kit use?**
+NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA), NIST IR 8547 and NSA CNSA 2.0, among others. See [Guidance the kit draws on](#guidance-the-kit-draws-on).
+
+**Can I use the templates commercially?**
+Yes, with attribution. See [License](#license).
+
+**Do I need a Google account?**
+You need one to make a copy in Google Drive. To work in Microsoft Office instead, use File > Download.
+
 ## Guidance the kit draws on
 
 Each workbook and document lists its own sources. The main ones are:
@@ -127,6 +155,10 @@ Each workbook and document lists its own sources. The main ones are:
 - Standards and deadlines in this area change. The workbooks reflect research done in November and December 2026.
 - Never store key material, passwords or secrets in the workbooks. Record identifiers and locations only.
 - Task durations, scoring weights and risk scores are starting assumptions. Adjust them to your organization.
+
+## Share and cite
+
+To cite the kit, use **Cite this repository** in the sidebar. To share it, link to https://github.com/anshug/pqc-migration-kit.
 
 ## License
 
