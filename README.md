@@ -1,6 +1,6 @@
 # PQC Migration Kit
 
-Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, brief executives and the board, and get public certificates ready for the 15 March 2027 browser cutoff.
+Open source templates to plan and run a post-quantum cryptography (PQC) migration: find your cryptography, rank the risk, question your vendors, put the commitments in the contract, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, brief executives and the board, and get public certificates ready for the 15 March 2027 browser cutoff.
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under [Project S (Skills)](https://docs.google.com/presentation/d/1LvQ-neAuVhU2dEkUm3f8KwKn3T94VR9SngJ53Xx52NI/edit?usp=sharing) of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://tejas-cyber-network.circle.so/checkout/executive-member)
 
@@ -23,8 +23,9 @@ Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under
 | 8 | **Quantum-Break Tabletop Exercise: Operation Shattered Curve** (v1.1): [Facilitator edition](https://docs.google.com/document/d/1yqye8j_4KwfH7IldZyt1BtjPofqAHcOTjIfoRuZI49s/edit?usp=sharing) and [Player edition](https://docs.google.com/document/d/14S559OFnI1ILXCEo410KdhJBN7UbSKkxBgarisChugg/edit?usp=sharing) | A discussion-based exercise that tests how you would respond if 256-bit elliptic curves were broken overnight: 4 modules, 19 injects, 18 decisions, facilitator notes, a scoring rubric and a 90-day roadmap |
 | 9 | [**PQC Executive and Board Briefing Deck**](https://docs.google.com/presentation/d/1CwCwYYo86llK-Bxcxwfbql6NmOQeDs06fCIGYfkT_Wo/edit?usp=sharing) (v1.2) | A 16-slide deck to win funding and report status: the decisions needed, where you are exposed, the dates, three options, a 90-day plan, six oversight measures and the motion, with speaker notes and sources |
 | 10 | [**15 March 2027 Certificate Readiness Checklist**](https://docs.google.com/spreadsheets/d/14R1FJQcljE8gql45ox5mG1w9uxpgVQCIeDi3LcJKLZc/edit?usp=sharing) (v1.2) | Finds every public certificate path that depends on a P-256 certificate authority before Windows (23 February 2027) and Chrome, Edge, Firefox and Apple (15 March 2027) stop trusting it: key dates, scope rules, a CA and provider guide, check commands, an inventory that works out what is affected, 21 cases a website scan misses, 23 readiness steps and a dashboard |
+| 11 | [**PQC Contract Clause Library**](https://docs.google.com/document/d/13RZXKjLbQkEN0Ks3-elbatPaDIAPqGdbNHA5tAovguU/edit?usp=sharing) (v1.4) | Procurement wording to adapt with counsel: 23 clauses on PQC support, updatable roots of trust, dated commitments and exit rights, each with a fallback position and a negotiator's note, plus a selector by contract type, a short form for low-risk purchases, three schedules and replies to common supplier objections |
 
-The templates are live Google Sheets. The policy and the tabletop exercise are live Google Docs, and the briefing deck is a live Google Slides file. The links above always point to the latest version of each one.
+The templates are live Google Sheets. The policy, the tabletop exercise and the contract clause library are live Google Docs, and the briefing deck is a live Google Slides file. The links above always point to the latest version of each one.
 
 ## Suggested order
 
@@ -38,14 +39,15 @@ The templates are live Google Sheets. The policy and the tabletop exercise are l
 8. **Tabletop exercise**: run it once the inventory and policy exist, to find out whether the plan holds up when the timeline shrinks from years to days. Repeat it every 12 months.
 9. **Executive and board briefing deck**: use it first to win funding, filling it with what you know so far, then again each quarter to report progress from the other templates.
 10. **15 March 2027 certificate readiness checklist**: start this one now, alongside the plan. It has fixed dates in January, February and March 2027 and does not wait for the rest of the kit.
+11. **Contract clause library**: use it with the vendor checklist, at every new purchase and renewal, to turn a vendor's answers into dated commitments. Start with devices that cannot be updated after purchase.
 
-The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on. The tabletop exercise points back to each template at the module where it closes a gap.
+The project plan links to the CBOM, discovery checklist, vendor checklist and risk worksheet at the tasks where each one is used. The exception register supports phase 8 of the plan, and the policy sets the algorithms, dates and exception rules the others rely on. The tabletop exercise points back to each template at the module where it closes a gap. The contract clause library takes its default algorithms from the policy and sets most supplier dates about six months ahead of the policy's targets.
 
 ## How to use the templates
 
 1. Open a template from the table above.
 2. Choose **File > Make a copy** to save your own editable copy to Google Drive.
-3. To work in Excel instead, choose **File > Download > Microsoft Excel (.xlsx)**. For the policy, choose **File > Download > Microsoft Word (.docx)**.
+3. To work in Excel instead, choose **File > Download > Microsoft Excel (.xlsx)**. For the policy or the clause library, choose **File > Download > Microsoft Word (.docx)**.
 
 Each workbook opens on a Read me tab that explains its tabs, which cells to fill in, and its sources. The policy opens with an About section: replace the items in [square brackets] and have legal and compliance review it before you adopt it.
 
@@ -75,6 +77,18 @@ From 15 March 2027, Chrome, Edge, Firefox and Apple platforms plan to stop trust
 Deal with the earliest dates first. AWS Certificate Manager's ACME endpoint rejects P-256 requests from 6 January 2027.
 
 Facts in the checklist were checked on 20 December 2026. Browser and CA plans are changing week by week, so open the links on its Sources tab before you act.
+
+## How to use the contract clause library
+
+The clauses are a starting point written from the customer's side. They are not legal advice. Have qualified counsel review any clause before you use it.
+
+1. Open the library from the table above and make your own copy (**File > Make a copy**).
+2. Find your contract type in section 1 and take the clauses it lists. For a low-risk purchase, use the short-form clause in section 8 instead.
+3. Copy the shaded text into your contract or security addendum. Always include Clause 1, because the other clauses rely on its definitions.
+4. Replace every item in [square brackets], and complete Schedules 1 and 2 with the supplier. Complete Schedule 3 wherever you use Clause 7, 10 or 22.
+5. Send the draft to counsel, then negotiate with the fallback positions, the notes and Part D.
+
+Legal and standards references in the library were checked on 22 December 2026. NIST has said a faster deprecation timeline is coming, and the US federal contractor rule on PQC had not been found in the Federal Register on that date, so re-check both before you sign.
 
 ## How to run the tabletop exercise
 
