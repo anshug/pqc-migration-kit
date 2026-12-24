@@ -1,4 +1,4 @@
-![pqc-migration-kit: Free post-quantum cryptography migration templates. By Anshu Gupta.](assets/banner.jpg)
+![pqc-migration-kit: Free templates for post-quantum migration. By Anshu Gupta.](assets/banner.jpg)
 
 # PQC Migration Kit: Post-Quantum Cryptography Migration Templates
 
