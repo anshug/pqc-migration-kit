@@ -27,22 +27,28 @@ h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
 ul,ol{list-style:none}
 a{color:var(--red);text-underline-offset:3px}
 a:focus-visible,summary:focus-visible{outline:3px solid #ff9a90;outline-offset:3px;border-radius:4px}
-.w{max-width:1080px;margin:0 auto;padding:0 28px}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
 .dark{background:var(--night);color:#fff}
 .hero{background:radial-gradient(90% 130% at 100% 100%,#e0231a 0%,#a3150e 28%,#520c0a 58%,transparent 85%),var(--night);color:#fff}
 nav{display:flex;flex-wrap:wrap;gap:6px 26px;padding:24px 0;font-size:15px;font-weight:500}
 nav a{color:#fff;text-decoration:none;padding:4px 0}
 nav a:hover{text-decoration:underline}
-.top{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center;padding:64px 0 76px}
-h1{font-weight:700;font-size:clamp(44px,7.4vw,84px);line-height:1.04;letter-spacing:-.025em}
+.top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:64px 0 76px}
+h1{font-weight:700;font-size:clamp(44px,6.2vw,76px);line-height:1.04;letter-spacing:-.025em}
 .lead{font-size:clamp(19px,2.2vw,24px);line-height:1.45;margin-top:22px;max-width:27em}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .btn{display:inline-block;padding:13px 24px;border-radius:16px;font-weight:500;font-size:16px;text-decoration:none;border:1.5px solid #fff;color:#fff}
 .btn.p{background:#fff;color:#a3150e}
 .btn:hover{background:#fbe9e7;color:#a3150e}
 .meta{margin-top:22px;font-size:15px}
-.who{text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
-.who img{display:block;width:210px;height:210px;border-radius:50%;border:5px solid #fff;margin-bottom:14px}
+.who{display:block;text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+.who img{display:block;width:210px;height:210px;border-radius:50%;border:5px solid #fff;margin:0 auto 14px}
+.orgs{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px;padding:12px 18px;background:#fff;border-radius:16px}
+.orgs a{display:flex;align-items:center;gap:7px;color:#120405;text-decoration:none;font-size:15px;line-height:1;white-space:nowrap}
+.orgs a:hover{text-decoration:underline}
+.orgs b{font-weight:700}
+.orgs img{display:block;height:36px;width:auto}
+.orgs .g{height:30px}
 main>.w{padding-top:84px}
 h2{font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.2;letter-spacing:-.015em}
 .sub{margin-top:12px;max-width:40em;color:var(--mute)}
@@ -84,10 +90,14 @@ footer h2{font-size:28px}
 footer p{margin-top:14px;color:#e9dcdc;font-size:16px}
 footer a{color:#fff}
 .links li{padding:6px 0}
-@media(max-width:820px){
+@media(max-width:900px){
 .w{padding-left:20px;padding-right:20px}
 .top{grid-template-columns:1fr;gap:36px;padding:36px 0 56px}
-.who{display:flex;align-items:center;gap:16px;order:2}
+.who{display:flex;align-items:center;gap:16px}
+.orgs{width:max-content;max-width:100%;gap:14px;padding:10px 14px}
+.orgs a{font-size:14px;gap:6px}
+.orgs img{height:30px}
+.orgs .g{height:25px}
 .who img{width:84px;height:84px;border-width:3px;margin:0}
 .dates dl,.foot{grid-template-columns:1fr;gap:28px}
 .group{grid-template-columns:1fr;gap:22px}
@@ -106,7 +116,12 @@ main>.w{padding-top:64px}
 <div class="btns"><a class="btn p" href="#templates">Get the templates</a><a class="btn" href="https://github.com/anshug/pqc-migration-kit">View on GitHub</a></div>
 <p class="meta">Open source under CC BY 4.0. Works in Google Workspace and Microsoft Office.</p>
 </div>
-<a class="who" href="https://www.linkedin.com/in/fromanshu/"><img src="assets/headshot.jpg" width="210" height="210" alt="">Anshu Gupta</a>
+<div class="by"><a class="who" href="https://www.linkedin.com/in/fromanshu/"><img src="assets/headshot.jpg" width="210" height="210" alt="">Anshu Gupta</a>
+<div class="orgs">
+<a href="https://www.tejascybernetwork.com"><img src="assets/logos/tejas.png" width="22" height="36" alt=""><b>Tejas</b></a>
+<a href="https://www.gciso.com"><img class="g" src="assets/logos/g-ciso.png" width="94" height="30" alt="G-CISO"></a>
+<a href="https://www.fixinsecurity.com"><img src="assets/logos/fixin-security.png" width="36" height="36" alt=""><span>Fixin <b>Security</b></span></a>
+</div></div>
 </div></div></header>
 
 <div class="dark"><div class="w dates">
