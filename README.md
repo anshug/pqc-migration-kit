@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/pqc-migration-kit)](https://github.com/anshug/pqc-migration-kit/stargazers)
 
-![PQC Migration Kit: 11 free templates for post-quantum cryptography migration](assets/social-preview.png)
+![PQC Migration Kit: free templates for post-quantum cryptography migration](assets/social-preview.png)
 
 **11 free, open source templates for CISOs, security architects, PKI and GRC teams who have to move an organization to post-quantum cryptography (PQC).** They open in Google Workspace and download to Excel, Word or PowerPoint.
 
