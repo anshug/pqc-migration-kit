@@ -1,4 +1,4 @@
-![PQC Migration Kit: free templates to plan and run your post-quantum cryptography migration, including the 15 March 2027 certificate deadline. By Anshu Gupta.](assets/banner.jpg)
+![PQC Migration Kit: free templates to plan and run your post-quantum cryptography migration, including the 15 March 2027 certificate deadline. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # PQC Migration Kit: Post-Quantum Cryptography Migration Templates
 
