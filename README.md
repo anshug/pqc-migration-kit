@@ -4,7 +4,7 @@
 
 ![PQC Migration Kit: free templates for post-quantum cryptography migration](assets/social-preview.png)
 
-**11 free, open source templates for CISOs, security architects, PKI and GRC teams who have to move an organization to post-quantum cryptography (PQC).** They open in Google Workspace and download to Excel, Word or PowerPoint.
+**Free, open source templates for CISOs, security architects, PKI and GRC teams who have to move an organization to post-quantum cryptography (PQC).** They open in Google Workspace and download to Excel, Word or PowerPoint.
 
 **Start with what you need:**
 [CBOM template](#what-is-in-the-kit) | [Project plan](#suggested-order) | [15 March 2027 certificate deadline](#how-to-use-the-certificate-readiness-checklist) | [Contract clauses](#how-to-use-the-contract-clause-library) | [Tabletop exercise](#how-to-run-the-tabletop-exercise) | [Board deck](#how-to-use-the-briefing-deck) | [FAQ](#faq)
