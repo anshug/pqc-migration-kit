@@ -13,7 +13,7 @@ If the kit saves you time, please star the repo. It helps other security teams f
 
 Use the kit to plan and run a PQC migration: find your cryptography, rank the risk, question your vendors, put the commitments in the contract, set the rules, manage the work against published deadlines, track the exceptions, rehearse an emergency with a tabletop exercise, brief executives and the board, and get public certificates ready for the 15 March 2027 browser cutoff.
 
-Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under [Project S (Skills)](https://docs.google.com/presentation/d/1LvQ-neAuVhU2dEkUm3f8KwKn3T94VR9SngJ53Xx52NI/edit?usp=sharing) of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://tejas-cyber-network.circle.so/checkout/executive-member)
+Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/) as a work under [Project S (Skills)](https://docs.google.com/presentation/d/1LvQ-neAuVhU2dEkUm3f8KwKn3T94VR9SngJ53Xx52NI/edit?usp=sharing) of [Tejas Cyber Network](https://www.tejascybernetwork.com). [Join Tejas](https://www.tejascybernetwork.com)
 
 ## Guide and video
 
