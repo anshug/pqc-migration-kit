@@ -85,11 +85,12 @@ details p{margin-top:10px;color:var(--mute);max-width:44em}
 .nb{white-space:nowrap}
 .faq{margin-top:30px}
 footer{margin-top:92px}
-.foot{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-top:64px;padding-bottom:64px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:44px;padding-top:64px;padding-bottom:64px}
 footer h2{font-size:28px}
 footer p{margin-top:14px;color:#e9dcdc;font-size:16px}
 footer a{color:#fff}
-.links li{padding:6px 0}
+.links h3{font-size:18px;margin-bottom:8px}
+.links li{padding:6px 0;font-size:16px;line-height:1.45}
 @media(max-width:900px){
 .w{padding-left:20px;padding-right:20px}
 .top{grid-template-columns:1fr;gap:36px;padding:36px 0 56px}
@@ -105,6 +106,7 @@ footer a{color:#fff}
 main>.w{padding-top:64px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:901px) and (max-width:1100px){.foot{grid-template-columns:repeat(3,1fr)}.foot>div:first-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -178,13 +180,23 @@ main>.w{padding-top:64px}
 <p>Founder and CISO, Fixin Security. The kit is a work under Project S (Skills) of <a href="https://www.tejascybernetwork.com">Tejas Cyber Network</a>.</p>
 <p>If it saves you time, <a href="https://github.com/anshug/pqc-migration-kit">star the repo</a> so other security teams can find it. Found a gap or an error? <a href="https://github.com/anshug/pqc-migration-kit/issues">Open an issue</a>.</p>
 <p>Copyright 2026 Anshu Gupta. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Provided as is, without warranty.</p></div>
-<ul class="links">
+<div class="links"><h3>Join the communities</h3><ul>
+<li><a href="https://tejas-cyber-network.circle.so/checkout/general-member">Join Tejas as a General Member</a></li>
+<li><a href="https://tejas-cyber-network.circle.so/checkout/executive-member">Join Tejas as an Executive Member</a></li>
+<li><a href="https://www.gciso.com/#apply">Join G-CISO: request an invitation</a></li>
+</ul></div>
+<div class="links"><h3>Follow on LinkedIn</h3><ul>
+<li><a href="https://www.linkedin.com/company/tejas-cyber-network/">Tejas</a></li>
+<li><a href="https://www.linkedin.com/company/gciso/">G-CISO</a></li>
+<li><a href="https://www.linkedin.com/company/fixin-security/">Fixin Security</a></li>
+<li><a href="https://www.linkedin.com/in/fromanshu/">Anshu Gupta</a></li>
+</ul></div>
+<div class="links"><h3>More on the kit</h3><ul>
 <li><a href="https://www.anshugupta.com/pqc-migration-kit">Full guide to the kit</a></li>
 <li><a href="https://youtu.be/mMdg-4-VuRc">Video: NSA's Post-Quantum Emergency</a></li>
-<li><a href="https://www.linkedin.com/in/fromanshu/">LinkedIn</a></li>
 <li><a href="https://www.anshugupta.com">anshugupta.com</a></li>
 <li><a href="https://www.fixinsecurity.com">fixinsecurity.com</a></li>
-</ul>
+</ul></div>
 </div></footer>
 </body>
 </html>
