@@ -1,0 +1,30 @@
+# PQC Migration Kit
+
+> Free, open source templates by Anshu Gupta for planning and running a post-quantum cryptography (PQC) migration, for CISOs, security architects, PKI and GRC teams. They open in Google Workspace and download to Excel, Word or PowerPoint. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Guide
+
+- [Web page](https://anshug.github.io/pqc-migration-kit/)
+- [Source on GitHub](https://github.com/anshug/pqc-migration-kit): The most current copy, with instructions for each template and an FAQ.
+- [Full guide](https://www.anshugupta.com/pqc-migration-kit)
+- [Video: NSA's Post-Quantum Emergency](https://youtu.be/mMdg-4-VuRc)
+
+## Templates
+
+- [CBOM Template](https://docs.google.com/spreadsheets/d/1cJLGOviS_Umj7KW12YEyTShMKskcFxrz3gZ7atClBpA/edit?usp=sharing): A living Cryptographic Bill of Materials (CBOM), also called a cryptographic inventory: 53 fields per cryptographic instance, mapped to CycloneDX, with automatic quantum-vulnerability flags, a CNSA 1.0 interim hardening check, priority scoring and a dashboard
+- [Cryptographic Discovery Coverage Checklist](https://docs.google.com/spreadsheets/d/1ESxyt2Jn3lFH1rYsElbfUX2jtSVkhpLmkwuK4xyQFdU/edit?usp=sharing): Where cryptography hides, the technique that finds it, and what each technique misses
+- [PQC Vendor Briefing Checklist](https://docs.google.com/spreadsheets/d/10HA7hMGSsgoiO1u4rVzyV5PklgTV-RvEtH-NP1PNsXQ/edit?usp=sharing): 88 questions to send vendors across 18 domains, with what a good answer looks like and a scorecard
+- [PQC Migration Project Plan](https://docs.google.com/spreadsheets/d/1C3Ys-iwjaK5-frDZRVtuLOOnARuoxzzuR9OiHffQiH8/edit?usp=sharing): 79 tasks in nine phases with timeline, phase gates, RACI, risk register, KPIs, communications plan and budget
+- [Quantum Risk Assessment and Prioritization Worksheet](https://docs.google.com/spreadsheets/d/1ZIA_Oqjjnj7EeZgiykSwAgr8PdBZtMD6q7vNPxYHLlA/edit?usp=sharing): Scores each system with Mosca's test and a likelihood and impact matrix, checks it against the 2030 and 2031 deadlines, flags interim hardening, and sorts systems into migration waves
+- [PQC Exception and Risk Acceptance Register](https://docs.google.com/spreadsheets/d/15mjbA3EnWhOXEqX47Q4G6VKw1uPEKktbfCGbaQhGsTA/edit?usp=sharing): A register for systems that cannot migrate in time: the reason, the compensating controls, who accepted the risk, the expiry date and the exit plan, with a one-page record for sign-off
+- [PQC Cryptographic Policy and Standard](https://docs.google.com/document/d/1qmPkdXkvkt6xs7opSAIBIyZUYFgMsTUCz5Rz6yqrYp8/edit?usp=sharing): A ready-to-adopt policy and technical standard: approved algorithms and parameter sets, legacy and banned lists, hybrid rules, key and certificate lifetimes, migration dates and the exception process
+- Quantum-Break Tabletop Exercise: Operation Shattered Curve ([Facilitator edition](https://docs.google.com/document/d/1yqye8j_4KwfH7IldZyt1BtjPofqAHcOTjIfoRuZI49s/edit?usp=sharing), [Player edition](https://docs.google.com/document/d/14S559OFnI1ILXCEo410KdhJBN7UbSKkxBgarisChugg/edit?usp=sharing)): A discussion-based exercise that tests how you would respond if 256-bit elliptic curves were broken overnight: 4 modules, 19 injects, 18 decisions, facilitator notes, a scoring rubric and a 90-day roadmap
+- [PQC Executive and Board Briefing Deck](https://docs.google.com/presentation/d/1CwCwYYo86llK-Bxcxwfbql6NmOQeDs06fCIGYfkT_Wo/edit?usp=sharing): A 16-slide deck to win funding and report status: the decisions needed, where you are exposed, the dates, three options, a 90-day plan, six oversight measures and the motion, with speaker notes and sources
+- [15 March 2027 Certificate Readiness Checklist](https://docs.google.com/spreadsheets/d/14R1FJQcljE8gql45ox5mG1w9uxpgVQCIeDi3LcJKLZc/edit?usp=sharing): Finds every public certificate path that depends on a P-256 certificate authority before Windows (23 February 2027) and Chrome, Edge, Firefox and Apple (15 March 2027) stop trusting it: key dates, scope rules, a CA and provider guide, check commands, an inventory that works out what is affected, 21 cases a website scan misses, 23 readiness steps and a dashboard
+- [PQC Contract Clause Library](https://docs.google.com/document/d/13RZXKjLbQkEN0Ks3-elbatPaDIAPqGdbNHA5tAovguU/edit?usp=sharing): Procurement wording to adapt with counsel: 23 clauses on PQC support, updatable roots of trust, dated commitments and exit rights, each with a fallback position and a negotiator's note, plus a selector by contract type, a short form for low-risk purchases, three schedules and replies to common supplier objections
+- [PQC Test and Validation Plan](https://docs.google.com/spreadsheets/d/1SMhSZ_sTr9wYfHkW-hE2FefegpenSa9BLxsfGSLOHJY/edit?usp=sharing): Proves that a system still works, still performs and can be rolled back before its PQC goes live: 60 interoperability and security tests and 20 performance measures for TLS, SSH, IPsec, PKI, signing and HSM or KMS, 12 rollback triggers, a rehearsed rollback plan, sign-off per system, a six-stage rollout log, test commands and a dashboard
+
+## Related
+
+- [Tejas Cyber Network](https://www.tejascybernetwork.com/)
+- [Anshu Gupta](https://www.anshugupta.com/)
