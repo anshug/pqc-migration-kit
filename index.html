@@ -19,6 +19,7 @@
 <meta name="theme-color" content="#120405">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C81A11'/%3E%3Cpath d='M11 25V7h6a5.5 5.5 0 0 1 0 11h-6' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"PQC Migration Kit","description":"Free, open source templates to plan and run a post-quantum cryptography migration.","url":"https://anshug.github.io/pqc-migration-kit/","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"author":{"@type":"Person","name":"Anshu Gupta","url":"https://www.linkedin.com/in/fromanshu/"},"sameAs":"https://github.com/anshug/pqc-migration-kit"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"NSA's Post-Quantum Emergency: What You Need to Know and What to Do About It","description":"The NSA's post-quantum advisory in plain English: what it says, whether RSA and elliptic curves are broken, and how to start a post-quantum cryptography migration.","thumbnailUrl":"https://i.ytimg.com/vi/mMdg-4-VuRc/maxresdefault.jpg","uploadDate":"2026-12-08T19:15:07-08:00","duration":"PT1H6M20S","embedUrl":"https://www.youtube.com/embed/mMdg-4-VuRc","author":{"@type":"Person","name":"Anshu Gupta","url":"https://www.linkedin.com/in/fromanshu/"}}</script>
 <style>
 @font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(assets/fonts/poppins-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(assets/fonts/poppins-latin-500-normal.woff2) format("woff2")}
@@ -56,6 +57,15 @@ h1{font-weight:700;font-size:clamp(44px,6.2vw,76px);line-height:1.04;letter-spac
 main>.w{padding-top:84px}
 h2{font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.2;letter-spacing:-.015em}
 .sub{margin-top:12px;max-width:40em;color:var(--mute)}
+.video{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:20px;scroll-margin-top:0}
+.video h2{font-size:clamp(25px,2.9vw,34px)}
+.video p{margin-top:16px;color:#e9dcdc}
+.video p a{color:#ff9a90}
+.player{position:relative;display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2a0b0c}
+.player img,.player iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#c81a11;border:3px solid #fff}
+.play::after{content:"";position:absolute;left:27px;top:20px;border-left:23px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+.player:hover .play{background:#a3150e}
 .dates{padding-top:60px;padding-bottom:64px}
 .dates h2{max-width:20em}
 .dates dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:36px}
@@ -104,7 +114,8 @@ footer a{color:#fff}
 .orgs img{height:30px}
 .orgs .g{height:25px}
 .who img{width:84px;height:84px;border-width:3px;margin:0}
-.dates dl,.foot{grid-template-columns:1fr;gap:28px}
+.dates dl,.foot,.video{grid-template-columns:1fr;gap:28px}
+.video{padding-top:48px}
 .group{grid-template-columns:1fr;gap:22px}
 .steps{columns:1}
 main>.w{padding-top:64px}
@@ -115,7 +126,7 @@ main>.w{padding-top:64px}
 </head>
 <body>
 <header class="hero"><div class="w">
-<nav aria-label="Page"><a href="#templates">Templates</a><a href="#order">Where to start</a><a href="#faq">FAQ</a><a href="https://youtu.be/mMdg-4-VuRc">Video</a><a href="https://github.com/anshug/pqc-migration-kit">GitHub</a></nav>
+<nav aria-label="Page"><a href="#templates">Templates</a><a href="#order">Where to start</a><a href="#faq">FAQ</a><a href="#video">Video</a><a href="https://github.com/anshug/pqc-migration-kit">GitHub</a></nav>
 <div class="top"><div>
 <h1>PQC Migration Kit</h1>
 <p class="lead">Free templates to plan and run your post-quantum cryptography migration, from the first inventory to the board meeting.</p>
@@ -130,7 +141,13 @@ main>.w{padding-top:64px}
 </div></div>
 </div></div></header>
 
-<div class="dark"><div class="w dates">
+<div class="dark"><section class="w video" id="video">
+<a class="player" href="https://youtu.be/mMdg-4-VuRc" aria-label="Play video: NSA's Post-Quantum Emergency"><img src="https://i.ytimg.com/vi/mMdg-4-VuRc/maxresdefault.jpg" width="1280" height="720" alt=""><span class="play"></span></a>
+<div><h2>NSA's Post-Quantum Emergency: What You Need to Know and What to Do About It</h2>
+<p>New to post-quantum cryptography? Watch this first. It explains in plain English what the NSA advisory says, whether RSA and elliptic curves are broken, and how to start your migration, so you know why each template is here.</p>
+<p>66 minutes, no math needed. <a href="https://youtu.be/mMdg-4-VuRc">Watch on YouTube</a></p></div>
+</section>
+<div class="w dates">
 <h2>Some public certificates could stop working in early 2027</h2>
 <dl>
 <div><dt>6 January 2027</dt><dd>AWS Certificate Manager's ACME endpoint starts rejecting <span class="nb">P-256</span> requests.</dd></div>
@@ -203,5 +220,14 @@ main>.w{padding-top:64px}
 <li><a href="https://www.fixinsecurity.com">fixinsecurity.com</a></li>
 </ul></div>
 </div></footer>
+<script>
+document.querySelector(".player").addEventListener("click",function(e){
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+e.preventDefault();
+var d=document.createElement("div"),f=document.createElement("iframe");
+d.className="player";f.title="NSA's Post-Quantum Emergency";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+f.referrerPolicy="strict-origin-when-cross-origin";f.src="https://www.youtube-nocookie.com/embed/mMdg-4-VuRc?autoplay=1&rel=0";
+d.appendChild(f);this.replaceWith(d);f.focus()});
+</script>
 </body>
 </html>

@@ -7,7 +7,7 @@
 - [Web page](https://anshug.github.io/pqc-migration-kit/)
 - [Source on GitHub](https://github.com/anshug/pqc-migration-kit): The most current copy, with instructions for each template and an FAQ.
 - [Full guide](https://www.anshugupta.com/pqc-migration-kit)
-- [Video: NSA's Post-Quantum Emergency](https://youtu.be/mMdg-4-VuRc)
+- [Video: NSA's Post-Quantum Emergency: What You Need to Know and What to Do About It](https://youtu.be/mMdg-4-VuRc): Watch this first for the basics. 66 minutes in plain English on what the NSA advisory says, whether RSA and elliptic curves are broken, and how to start a PQC migration
 
 ## Templates
 
